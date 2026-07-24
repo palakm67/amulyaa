@@ -1,0 +1,17 @@
+{
+  "_comment": "Central lookup table. Every path here is relative to /src/assets/. Swap a file, keep the key the same, and every component that references it updates automatically.",
+  "textures": {
+    "wallPlaster": "textures/wall-plaster.jpg",
+    "woodFloor": "textures/wood-floor.jpg",
+    "cityscape": "textures/city-night.jpg"
+  },
+  "models": {
+    "_comment": "Optional. Leave empty to use code-built low-poly primitives (current default). Drop a .glb here and reference its key from a component to swap in a real model later.",
+    "door": null,
+    "cat": null,
+    "cake": null
+  },
+  "misc": {
+    "catTexture": "textures/cat-fur.jpg"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "_comment": "One object per friend. 'photo' is a filename inside src/assets/photos/friends/. Layout auto-arranges any number of friends in an arc — just add or remove entries, no code changes needed.",
+  "friends": [
+    {
+      "id": "friend-1",
+      "name": "naina :3",
+      "photo": "placeholder-1.jpg",
+      "message": "happyy birthday amulya!!!!! i love you so so so soo so so much!! HAPPY 19TH!!!! HAVE A GREAT DAY BABY :3 YOURE THE LIGHT OF MY LIFE AND THE BOON OF MY EXISTENCE 😛",
+      "driveUrl": "https://drive.google.com/file/d/1d-1WzO8jyN3X5DmYMxL6OkDMPaHHt4XV/view?usp=sharing"
+    },
+    {
+      "id": "friend-2",
+      "name": "bread 🥖🥖🥖🥖",
+      "photo": "placeholder-2.jpg",
+      "message": "HIPATI HOPITI BIRTHDAY TO YOU I AM SO PROUD TO BE SOMEONE WHO IS ASSOCIATED WITH YOU MWUAH",
+      "driveUrl": "https://drive.google.com/file/d/1YvwfwCIQaps002I9HL6JvmtGj1lSxH2K/view?usp=drive_link"
+    },
+    {
+      "id": "friend-3",
+      "name": "paawan",
+      "photo": "placeholder-3.jpg",
+      "message": "happy birthday bi-haran❗ mujhe marna band kar 🙏🏻",
+      "driveUrl": "https://drive.google.com/file/d/1btX9BZSVWKV5ae5AgQrUM3L0swfFHll9/view?usp=drive_link"
+    },
+    {
+      "id": "friend-4",
+      "name": "Divija",
+      "photo": "placeholder-4.jpg",
+      "message": "Love loveee loveeee loveeeeeee (screaming) In that name of mighty heavenss, may you cross 1 million followers by this year ",
+      "driveUrl": "https://drive.google.com/file/d/1A2WcKsESogNv0PpfQyb0Sva7CBSxMeoY/view?usp=drive_link"
+    },
+    {
+      "id": "friend-5",
+      "name": "Srishti",
+      "photo": "placeholder-5.jpg",
+      "message": "HAPPY BIRTHDAY AMMUKUTTY ILYSMMMM YOU’RE THE BESTEST PERSON EVER I LOVE YOU MWAH MY NUMBER ONE I WISH YOU ALL THE HAPPINESS IN THE WORLD AND I HOPE YOU ACHIEVE EVERYTHING YOU HAVE EVER DREAMED OF!!",
+      "driveUrl": "https://drive.google.com/file/d/1P5HtZR89ZspohpV6X8UAs99ehimL72zX/view?usp=drive_link"
+    },
+    {
+      "id": "friend-6",
+      "name": "Nini",
+      "photo": "placeholder-6.jpg",
+      "message": "i hope you get everything you want and more (idk how to write wishes i just wish we meet soon)",
+      "driveUrl": "https://drive.google.com/file/d/1ay1KuCdk8zMSy2LRP3Pd2zs08mlzpOi8/view?usp=drive_link"
+    },
+    {
+      "id": "friend-7",
+      "name": "Shaurya",
+      "photo": "placeholder-7.jpg",
+      "message": "Happppyyyyyy Birthdayyyyyyy my babuuuuu",
+      "driveUrl": "https://drive.google.com/file/d/1LvdrXLWhhDfMT8YigOuAPhVX4EkEBLJE/view?usp=drive_link"
+    },
+    {
+      "id": "friend-8",
+      "name": "Ekta",
+      "photo": "placeholder-8.jpg",
+      "message": "Wish you very happy birthday amu ,I love Amulya",
+      "driveUrl": "https://drive.google.com/file/d/1Q6Vy6TmllYwGJWbebZ9wXmqL70VW8oh8/view?usp=drive_link"
+    },
+    {
+      "id": "friend-9",
+      "name": "Bhosadpappu",
+      "photo": "placeholder-9.jpg",
+      "message": "Bhaiii ka buddayyyy!!! oyeee~~ oyeee~~",
+      "driveUrl": "https://drive.google.com/drive/folders/11bH4KDgR_Gib4HyvIPTRLkyDix9t9zUJ?usp=drive_link"
+    },
+    {
+      "id": "friend-10",
+      "name": "ANKU",
+      "photo": "placeholder-10.jpg",
+      "message": "HAPPPPIIIY BIRTHDAYY DIDIII",
+      "driveUrl": "https://drive.google.com/drive/folders/12muNvsMpsCyg-hErN9yBYOs5wiFeqZLbXpNBwOvZGgDjHw1i9SC5TGksUoM4xRDlp_5IWdQQ?usp=drive_link"
+    }
+  ]
+}

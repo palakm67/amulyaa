@@ -1,0 +1,53 @@
+{
+  "dimensions": {
+    "width": 11,
+    "depth": 11,
+    "height": 4.6
+  },
+  "lighting": {
+    "tone": "warm-lamp",
+    "keyLightColor": "#ffd9a0",
+    "ambientColor": "#8a7a72",
+    "ambientIntensity": 0.55,
+    "keyLightIntensity": 1.1,
+    "fillLightColor": "#ffe6c9",
+    "fillLightIntensity": 0.55,
+    "hemiSkyColorTop": "#7c8fc9",
+    "hemiGroundColor": "#5a4436",
+    "hemiIntensity": 0.4,
+    "enableBreathing": true,
+    "breathingSpeed": 0.15,
+    "breathingStrength": 0.06
+  },
+  "walls": {
+    "doorWall": { "color": "#e9c9a8", "textureKey": "wallPlaster" },
+    "leftWall": { "color": "#e2bfa0", "textureKey": "wallPlaster" },
+    "rightWall": { "color": "#e2bfa0", "textureKey": "wallPlaster" },
+    "frontWall": { "color": "#ecd4b8", "textureKey": "wallPlaster" }
+  },
+  "floor": {
+    "color": "#8a5a3b",
+    "textureKey": "woodFloor",
+    "rug": {
+      "color": "#f6b9c9",
+      "radius": 2.2
+    }
+  },
+  "ceiling": {
+    "color": "#f3e6d8",
+    "decorations": ["streamers", "hangingStars", "balloons"],
+    "balloonColors": ["#f7c9d2", "#ffe1a8", "#c9e4de", "#e8879a"]
+  },
+  "frontWall": {
+    "bannerText": "HAPPY BIRTHDAY AMULYAAA!!!",
+    "bannerColors": ["#e8879a", "#ffe1a8", "#c9e4de"]
+  },
+  "door": {
+    "imageTexture": null
+  },
+  "doorNote": {
+    "text": "for Amulya",
+    "color": "#000000",
+    "font": "hand"
+  }
+}

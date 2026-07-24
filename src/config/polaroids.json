@@ -1,0 +1,106 @@
+{
+  "_comment": "Photos hang across the gallery wall, auto-arranged into as many rows as needed. 'featured: true' makes one photo intentionally larger/crooked for that handmade, favorite-photo feel — use it on exactly one.",
+  "polaroids": [
+    {
+      "id": "p1",
+      "file": "placeholder-1.jpg",
+      "caption": "",
+      "featured": true
+    },
+    {
+      "id": "p2",
+      "file": "placeholder-2.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p3",
+      "file": "placeholder-3.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p4",
+      "file": "placeholder-4.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p5",
+      "file": "placeholder-5.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p6",
+      "file": "placeholder-6.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p7",
+      "file": "placeholder-7.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p8",
+      "file": "placeholder-8.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p9",
+      "file": "placeholder-9.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p10",
+      "file": "placeholder-10.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p11",
+      "file": "placeholder-11.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p12",
+      "file": "placeholder-12.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p13",
+      "file": "placeholder-13.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p14",
+      "file": "placeholder-14.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p15",
+      "file": "placeholder-15.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p16",
+      "file": "placeholder-16.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p17",
+      "file": "placeholder-17.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p18",
+      "file": "placeholder-18.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p19",
+      "file": "placeholder-19.jpg",
+      "caption": ""
+    },
+    {
+      "id": "p20",
+      "file": "placeholder-20.jpg",
+      "caption": ""
+    }
+  ]
+}

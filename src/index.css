@@ -1,0 +1,41 @@
+:root {
+  --font-hand: 'Caveat', cursive;
+  --font-body: 'Quicksand', sans-serif;
+  --color-warm-white: #fff8f0;
+  --color-blush: #f7c9d2;
+  --color-deep: #3a2a2f;
+  --color-accent: #e8879a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0b0710;
+  font-family: var(--font-body);
+  color: var(--color-warm-white);
+}
+
+canvas {
+  touch-action: none;
+}
+
+/* Respect reduced-motion preferences site-wide for any CSS-driven animation */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}

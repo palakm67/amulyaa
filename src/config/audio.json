@@ -1,0 +1,32 @@
+{
+  "_comment": "songs[0] is always what plays first when the radio is clicked on. Clicking the radio again advances/shuffles. All paths are relative to src/assets/audio/.",
+  "songs": [
+    {
+      "label": "Happy Birthday",
+      "file": "music/song0.mp3"
+    },
+    {
+      "label": "llalalalalalala",
+      "file": "music/song1.mp3"
+    },
+    {
+      "label": "papapapapapap~~~~~",
+      "file": "music/song2.mp3"
+    }
+  ],
+  "crossfadeDurationMs": 1200,
+  "sfx": {
+    "doorOpen": "sfx/door-open.mp3",
+    "roomAmbience": "sfx/room-ambience.mp3",
+    "catPurr": "sfx/cat-purr.mp3",
+    "confettiPop": "sfx/confetti-pop.mp3",
+    "cheer": "sfx/cheer-clap.mp3",
+    "friendHonk": "sfx/honk.mp3",
+    "sliceCollect": "sfx/collect-chime.mp3"
+  },
+  "volumes": {
+    "music": 0.5,
+    "ambience": 0.25,
+    "sfx": 0.7
+  }
+}
